@@ -1,0 +1,87 @@
+{
+  "data": {
+    "stocks": 15,
+    "days": 2434,
+    "splits_and_bonuses_fixed": 16,
+    "rights_issues_fixed": 2
+  },
+  "backtest_start": "2013-08-01",
+  "backtest_end": "2021-04-30",
+  "performance": {
+    "equal_weight": {
+      "yearly_return": 0.17278435924126612,
+      "volatility": 0.1733836016793517,
+      "sharpe": 0.6606708745730909,
+      "max_drawdown": -0.34180683738171913
+    },
+    "min_variance": {
+      "yearly_return": 0.15768029489425706,
+      "volatility": 0.15283328595179121,
+      "sharpe": 0.6425638249054452,
+      "max_drawdown": -0.3057577373058923
+    },
+    "max_sharpe": {
+      "yearly_return": 0.16682380569558108,
+      "volatility": 0.17243634619358153,
+      "sharpe": 0.633485612351832,
+      "max_drawdown": -0.28619748838646386
+    }
+  },
+  "yearly_turnover": {
+    "equal_weight": 0.6128633243064148,
+    "min_variance": 1.092497308363114,
+    "max_sharpe": 2.921395778271827
+  },
+  "min_variance_vol_vs_equal": -0.1185251403738018,
+  "max_sharpe_promised": 1.737504929461148,
+  "max_sharpe_delivered": 0.633485612351832,
+  "delivered_share_of_promise": 0.3645950014934891,
+  "sharpe_difference_95ci_vs_equal": {
+    "min_variance": [
+      -0.31868511229071644,
+      0.26113062338609233
+    ],
+    "max_sharpe": [
+      -0.5151116847076195,
+      0.41033083777808144
+    ]
+  },
+  "var_99": {
+    "historical": {
+      "days": 1933,
+      "breaches": 30,
+      "expected": 19.330000000000002,
+      "average_var": 0.024378759014487116,
+      "kupiec_p": 0.024037167804978186,
+      "christoffersen_p": 0.010440414787524943,
+      "passes_both": false
+    },
+    "normal": {
+      "days": 1933,
+      "breaches": 36,
+      "expected": 19.330000000000002,
+      "average_var": 0.022341179427853925,
+      "kupiec_p": 0.0006667919349893566,
+      "christoffersen_p": 0.031127045706016043,
+      "passes_both": false
+    },
+    "ewma": {
+      "days": 1933,
+      "breaches": 37,
+      "expected": 19.330000000000002,
+      "average_var": 0.02294550406919646,
+      "kupiec_p": 0.0003340926622178878,
+      "christoffersen_p": 0.2293405314895096,
+      "passes_both": false
+    },
+    "garch_t": {
+      "days": 1933,
+      "breaches": 34,
+      "expected": 19.330000000000002,
+      "average_var": 0.0232306711995355,
+      "kupiec_p": 0.002456788783253714,
+      "christoffersen_p": 0.2697162565071773,
+      "passes_both": false
+    }
+  }
+}
